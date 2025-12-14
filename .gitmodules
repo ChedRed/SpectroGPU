@@ -1,0 +1,6 @@
+[submodule "external/sdl"]
+	path = external/sdl
+	url = git@github.com:libsdl-org/sdl
+[submodule "external/VkFFT"]
+	path = external/VkFFT
+	url = https://github.com/DTolm/VkFFT
